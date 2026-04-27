@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle at top, #222244, #050510);
+  color: white;
+}
+
+.hero {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+h1 {
+  font-size: 4rem;
+}
+
+a {
+  color: white;
+  border: 1px solid white;
+  padding: 1rem 1.5rem;
+  text-decoration: none;
+}
